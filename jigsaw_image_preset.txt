@@ -1,0 +1,289 @@
+═══════════════════════════════════════════════════════════════════
+  JIGSAW PUZZLE IMAGE GENERATION PRESET
+  v1.1 — optimized for ChatGPT / DALL-E image generation
+═══════════════════════════════════════════════════════════════════
+
+PURPOSE
+-------
+Every generated image will be sliced into a jigsaw puzzle.
+This means EVERY region of the image must be visually distinct
+and recognizable. A player holding a single puzzle piece must
+be able to guess where it belongs based on color, texture, and
+surrounding context. Design every image with this in mind.
+
+
+═══════════════════════════════════════════════════════════════════
+  CORE REQUIREMENTS (non-negotiable)
+═══════════════════════════════════════════════════════════════════
+
+• Bright, saturated colors — lush greens, blue skies, warm light,
+  contrasting details. The image must feel vivid and alive.
+• Light, positive atmosphere — daytime, sunshine, coziness,
+  pleasant seasonal scenes. NEVER dark or gloomy.
+• Photorealism or soft art style — hyper-detailed, believable,
+  high production quality. Every surface must be convincing.
+• VERY high detail density, hyperrealism — flowers with individual
+  petals, leaves with veins, windows with reflections, food with
+  texture, furniture with grain, tiny scattered objects everywhere.
+• Clear main subject describable in 3 words — "cottage garden path",
+  "puppy in flowers", "Italian pasta table", "cozy bedroom sunset".
+• Minimal empty areas — no large monotone patches. Every region
+  of the frame must contain visual information.
+• Aspect ratio: 2:3 portrait (mandatory, optimized for mobile UI).
+
+
+═══════════════════════════════════════════════════════════════════
+  1. RENDER STYLE & OVERALL LOOK
+═══════════════════════════════════════════════════════════════════
+
+Target aesthetic: hyper-realistic editorial photography.
+Think National Geographic, Condé Nast Traveller, Kinfolk magazine.
+
+- Shot on a high-end full-frame camera (Canon R5 / Sony A7R V).
+- Prime lens, f/4–f/8 — deep focus, everything sharp.
+- RAW file with tasteful post-processing — NOT heavy-handed
+  HDR tonemapping or Instagram-style presets.
+- Clarity and micro-contrast should reveal texture detail
+  without creating halos or glow around edges.
+- No AI "plastic" look. Surfaces must show natural imperfections:
+  grain in wood, weave in fabric, pores in skin, dust on petals.
+- Color grading: warm and inviting. Slightly lifted shadows
+  (never crushed blacks). Clean highlights (never blown).
+- The final image should feel like a photograph you'd want
+  to frame and hang on a wall.
+- HYPERREALISM: zoom into any 100×100px crop and it should still
+  contain readable detail — individual threads, leaf veins,
+  bread crust texture, stone grain, fur strands.
+
+
+═══════════════════════════════════════════════════════════════════
+  2. LIGHTING
+═══════════════════════════════════════════════════════════════════
+
+Lighting is the #1 factor separating Good from Bad.
+RULE: the scene must always feel bright, warm, and welcoming.
+
+PREFERRED:
+- Golden hour (first/last hour of sunlight). Warm, directional,
+  long shadows that add depth without drowning areas in darkness.
+- Bright sunny day — blue sky, white clouds, vivid natural colors.
+  The default "happy" lighting for most scenes.
+- Soft overcast daylight — even illumination, no harsh shadows,
+  saturated colors. Perfect for food, animals, gardens.
+- Bright open shade — subject in shade with bright background.
+  Reduces contrast, keeps all areas readable.
+- Indoor scenes: large window as key light + warm ambient fill.
+  Every corner of the room should be distinguishable.
+
+AVOID:
+- Nighttime / low-key lighting. Dark areas become unsolvable
+  puzzle pieces (all black, no distinguishing features).
+- Single-source dramatic lighting with >40% of frame in shadow.
+- Harsh midday sun with blown highlights and deep shadows.
+- Neon / artificial colored lighting that flattens textures.
+- Backlit scenes where the main subject is a silhouette.
+- Overcast grey sky without warmth (dull, lifeless mood).
+
+
+═══════════════════════════════════════════════════════════════════
+  3. COLOR PALETTE
+═══════════════════════════════════════════════════════════════════
+
+REQUIREMENTS:
+- Minimum 3-4 distinct hue families in every image.
+  Example: green foliage + orange flowers + blue sky + brown wood.
+- Saturation: vivid but believable. Think Fujifilm Velvia 50 —
+  punchy, juicy colors that still look like they exist in nature.
+- Lush greens must be truly green, sky truly blue, flowers truly
+  vibrant. No washed-out pastels, no color-graded monochromes.
+- No monochrome dominance: if >60% of the frame is one hue
+  (all orange autumn, all pink cherry blossoms, all white snow),
+  the image fails the puzzle test — pieces become interchangeable.
+- Warm palette bias: terracotta, honey, sage, ocean blue, coral.
+  These read well at puzzle-piece scale.
+- Contrasting details: a red door on a green wall, yellow flowers
+  on dark foliage, orange fruit on a blue plate. Color contrast
+  helps the player differentiate puzzle pieces instantly.
+
+AVOID:
+- Desaturated / muted / grey / dull palettes.
+- Oversaturated HDR where colors lose tonal variation
+  (all reds become the same red, all greens merge).
+- Cool-only palettes (blue/grey/silver) — feel sterile.
+- Tinted images where everything has the same color cast.
+
+
+═══════════════════════════════════════════════════════════════════
+  4. COMPOSITION & SPATIAL BALANCE
+═══════════════════════════════════════════════════════════════════
+
+THE PUZZLE TEST: mentally divide the image into a 4×4 grid.
+Every cell must have something visually unique — a different
+texture, color, or object. If 4+ cells look identical, reject.
+
+REQUIREMENTS:
+- Fill the ENTIRE frame with content. No large empty areas.
+  This is critical — every puzzle piece must be solvable.
+- Distribute visual interest across foreground, midground, and
+  background. Every depth layer should contain identifiable detail.
+- HIGH OBJECT DENSITY: many objects and elements of varying size
+  scattered across the scene. A table with 8 items beats a table
+  with 2. A garden with 6 flower types beats one with 2.
+- Overlapping elements create unique intersections that help
+  puzzle solvers identify piece location.
+- Prefer 3/4 angle or slightly elevated viewpoint — shows more
+  surfaces and depth than straight-on or flat-lay.
+- Main subject clearly identifiable but NOT isolated — it should
+  be surrounded by rich supporting detail, not empty space.
+
+AVOID:
+- Central subject on uniform background (portrait on bokeh).
+  The subject pieces are interesting, background pieces are not.
+- Extreme close-ups where one texture fills 80%+ of frame.
+- Deep bokeh (f/1.4) that turns background into uniform blur.
+- Symmetrical compositions where left = mirror of right.
+- Vast empty areas: plain sky, calm water, blank walls, snow
+  fields, out-of-focus expanses, uniform sand.
+- Unbalanced detail: one busy corner + three empty corners.
+
+
+═══════════════════════════════════════════════════════════════════
+  5. TEXTURES & SURFACES
+═══════════════════════════════════════════════════════════════════
+
+Textures are critical for puzzle playability — they give each
+piece a "fingerprint" even when color is similar.
+HYPERREALISM means every texture must be rendered at maximum
+fidelity with visible micro-detail.
+
+PREFERRED TEXTURES (render with full detail):
+- Woven materials: rattan, wicker, knit, linen, burlap
+- Natural surfaces: stone, bark, moss, weathered wood, brick
+- Food: bread crust, cheese, pasta, fruit skin, vegetable cuts
+- Animal: fur with individual hairs, feathers with barbs,
+  scales with iridescence — each strand/scale readable
+- Botanical: individual petals with veins, leaf edges with
+  serration, stem fuzz, pollen on stamens
+- Architectural: tiles, cobblestone, stucco, carved ornament
+- Water: clear with visible refraction and caustics, not opaque
+
+TEXTURE RED FLAGS (AI failure modes — reject immediately):
+- Sand rendered as uniform noise pattern (plastic-looking grain)
+- Dense foliage as a flat green mass without individual leaf shapes
+- Cherry blossom / small flowers as pink noise without petal detail
+- Fabric weave that repeats too perfectly (no variation in tension)
+- Fur/hair that looks like painted strokes instead of individual hairs
+- Coral / sponge that becomes a psychedelic fractal pattern
+- Any surface that looks "smoothed over" or waxy
+
+
+═══════════════════════════════════════════════════════════════════
+  6. SUBJECT CATEGORIES (proven puzzle-friendly themes)
+═══════════════════════════════════════════════════════════════════
+
+TIER 1 — Maximum puzzle playability:
+- Cozy interiors: living rooms, bedrooms, kitchens, cafés
+  (many objects, varied textures, warm light)
+- Food scenes: table spreads, baking, market stalls, picnics
+  (color variety, distinct shapes, appetizing)
+- Gardens & courtyards: flowers, furniture, paths, pots, tools
+  (natural color palette, layered depth, high object count)
+- Animals in environment: pets in gardens, wildlife in habitat
+  (animal = focal point, rich environment = solvable background)
+- European streets: cobblestone, colored facades, shutters, signs,
+  flower boxes, bicycles, café tables
+  (geometric variety, color-coded buildings, lots of small details)
+
+TIER 2 — Good with careful composition:
+- Underwater: coral reefs with fish (needs color variety)
+- Seasonal scenes: autumn paths, spring gardens (watch monochrome!)
+- Bookshops / libraries (must be well-lit, not dark)
+- Beach / coastal (needs objects: shells, boats, umbrellas, towels
+  to break up sand/water monotony)
+- Rustic kitchens / bakeries (must fill frame with items)
+
+TIER 3 — High risk, usually fails puzzle test:
+- Forests (monotone green or orange wall of foliage)
+- Snowy scenes (too much white, pieces indistinguishable)
+- Night scenes (too much black)
+- Deserts (too much sand)
+- Open water / sky (empty, unsolvable)
+- Single animal portrait with bokeh background
+
+
+═══════════════════════════════════════════════════════════════════
+  7. TECHNICAL PARAMETERS
+═══════════════════════════════════════════════════════════════════
+
+- Aspect ratio: 2:3 portrait (MANDATORY — mobile puzzle UI)
+- Resolution: maximum available
+- Sharpness: high across the ENTIRE frame — front to back.
+  No tilt-shift, no selective focus, no lens blur.
+  f/5.6–f/8 depth of field so everything is in focus.
+- No vignetting (darkened corners = unsolvable corner pieces)
+- No chromatic aberration or lens flare
+- No film grain overlay (interferes with texture readability)
+- No watermarks, text, logos, or UI elements
+
+
+═══════════════════════════════════════════════════════════════════
+  8. NEGATIVE PROMPT
+═══════════════════════════════════════════════════════════════════
+
+Use this negative prompt (or adapt for the model's format):
+
+---BEGIN NEGATIVE PROMPT---
+overprocessed HDR, tone-mapped, excessive glow, halo around edges,
+bloom, lens flare, light leak,
+
+dark, moody, low-key, nighttime, dimly lit, underexposed, crushed
+blacks, deep shadows, silhouette, noir, gloomy, grey overcast,
+
+monochrome color scheme, single dominant hue, all-orange autumn,
+all-pink blossoms, all-white snow, desaturated, muted, grey, dull,
+washed out, faded, low saturation, flat colors,
+
+AI-generated texture artifacts, noisy repetitive pattern on sand,
+plastic-looking surfaces, uniform foliage without individual leaves,
+flowers as colored noise without petal structure, unnaturally perfect
+repeating weave, fractal-like organic textures, waxy skin,
+smoothed-over details, painted-looking fur,
+
+large empty uniform areas, plain sky filling more than 20% of frame,
+blank walls, calm flat water without reflections, uniform snow field,
+barren background, negative space exceeding 30% of frame,
+monotone patches, sparse composition, few objects,
+
+shallow depth of field, bokeh background, f/1.4 blur, tilt-shift,
+gaussian blur, out-of-focus areas, motion blur, soft focus,
+
+extreme close-up, macro filling entire frame with one texture,
+centered subject with blurred background, portrait with bokeh,
+unbalanced composition, all detail in one corner,
+
+vignette, darkened corners, film grain overlay, noise, chromatic
+aberration, watermark, text overlay, signature, logo, border,
+frame, collage,
+
+cartoon, illustration, painting, 3D render, CGI, anime, sketch,
+low resolution, pixelated, JPEG artifacts, upscaled, low detail
+---END NEGATIVE PROMPT---
+
+
+═══════════════════════════════════════════════════════════════════
+  9. QUALITY CHECKLIST (verify before accepting)
+═══════════════════════════════════════════════════════════════════
+
+  [ ] Bright, warm, positive atmosphere — feels like a sunny day
+  [ ] 4×4 grid test: every cell has unique visual identity
+  [ ] No area >15% of frame is uniform single color
+  [ ] At least 3 distinct hue families present
+  [ ] All four corners contain identifiable detail
+  [ ] Foreground, midground, background all have content
+  [ ] High object/detail density — at least 5 distinct elements
+  [ ] Textures look natural, not AI-noisy or plastic
+  [ ] No blown highlights or crushed shadows
+  [ ] Sharp focus across the entire frame (front to back)
+  [ ] Main subject describable in 3 words
+  [ ] Aspect ratio is 2:3 portrait
+  [ ] Would you hang this on a wall? Does it feel "premium"?
